@@ -1,0 +1,5 @@
+gradio==6.11.0
+openai>=2.24.0
+python-dotenv>=1.0.0
+pypdf>=6.0.0
+requests>=2.32.0
